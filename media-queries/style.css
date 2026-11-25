@@ -1,0 +1,27 @@
+*{
+    margin: 0px;
+    padding: 5px;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(114, 137, 223);
+}
+.container{
+    display: flex;
+    gap: 10px;
+}
+.box{
+        color: wheat;
+        display: flex;
+        justify-content: center;
+}
+
+@media(width<=400)
+{
+    body{
+        background-color: rgb(224, 124, 124);
+    }
+    .container{
+        flex-direction: column;
+    }
+}
