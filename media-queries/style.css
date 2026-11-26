@@ -1,6 +1,6 @@
 *{
     margin: 0px;
-    padding: 5px;
+    padding: 0px;
     box-sizing: border-box;
 }
 body{
@@ -14,14 +14,31 @@ body{
         color: wheat;
         display: flex;
         justify-content: center;
+        border: 2px solid black;
 }
-
-@media(width<=400)
-{
+/* @media (min-width:400px) {
     body{
-        background-color: rgb(224, 124, 124);
+        background-color: white;
+    }
+}
+@media (max-width:600px) {
+    body{
+        background-color: rgb(86, 220, 81);
+    }
+} */
+ /* @media(orientation: landscape)
+ {
+    body{
+            background-color: brown;
     }
     .container{
-        flex-direction: column;
+        justify-content: space-between;
     }
-}
+ } */
+  @media (min-width:768px) and (max-width:990px){
+    body{
+        background-color: chocolate;
+    }
+  }
+
+ 
