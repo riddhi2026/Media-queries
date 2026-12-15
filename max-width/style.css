@@ -1,0 +1,282 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #222;
+}
+
+header {
+    background: #14213d;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #fca311;
+}
+
+.hero {
+    min-height: 450px;
+    background: url("https://www.shutterstock.com/image-photo/developer-writing-code-on-laptop-260nw-2825767237.jpg") center/cover;
+    color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: #fca311;
+    color: hsl(221, 51%, 16%);
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 35px;
+    color: #14213d;
+}
+
+.about,
+.courses,
+.schedule,
+.contact {
+    padding: 65px 7%;
+    background-color: hsl(221, 51%, 16%);
+    color: white;
+}
+
+.con {
+    color: white;
+}
+
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    background-color: hsl(221, 51%, 16%);
+    color: rgb(255, 242, 242);
+}
+
+.about-content img {
+    width: 45%;
+    border-radius: 10px;
+}
+
+.about-content p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.courses {
+    background: #f1f5f9;
+}
+
+.course-container {
+    display: flex;
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    flex: 1;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px #ccc;
+    text-align: center;
+    /* height: 80px;
+    width: 80px; */
+    padding-bottom: 25px;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 20px 10px 10px;
+    color: #14213d;
+}
+
+.card p {
+    padding: 0 15px;
+    line-height: 1.6;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    color: #222;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+.t2 {
+    color: #f1f5f9;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 16px;
+    text-align: center;
+}
+
+th {
+    background: #14213d;
+    color: white;
+}
+
+.t1 {
+    color: #000;
+}
+
+.contact {
+    text-align: center;
+    background: #f1f5f9;
+}
+
+.contact p {
+    margin: 12px;
+}
+
+footer {
+    background: #14213d;
+    color: rgb(20, 20, 20);
+    text-align: center;
+    padding: 22px;
+}
+
+
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .about-content {
+        flex-direction: column;
+    }
+
+    .about-content img {
+        width: 100%;
+    }
+
+    .course-container {
+        flex-wrap: wrap;
+    }
+
+    .card {
+        flex: 1 1 40%;
+    }
+}
+
+
+/* 
+@media (max-width: 576px) {
+
+    header {
+        padding: 20px 10px;
+    }
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero {
+        min-height: 350px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .about, .courses, .schedule, .contact {
+        padding: 40px 15px;
+    }
+
+    .about-content p {
+        font-size: 16px;
+    }
+
+    .course-container {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .card img {
+        height: 180px;
+    }
+
+    th, td {
+        padding: 12px;
+    }
+}  */
