@@ -1,0 +1,77 @@
+
+# 🌐 Programming World – TechWorld Academy
+
+Welcome to **Programming World**, a simple and responsive educational website for TechWorld Academy. This website provides information about programming courses, course schedules, and contact details.
+
+## 📌 About the Project
+
+TechWorld Academy provides quality education in programming, web development, and computer technology. The goal of this project is to present academy information and available courses through a clean and user-friendly website.
+
+## 🚀 Features
+
+- **Home Section:** Attractive hero section with a welcome message.
+- **About Section:** Information about TechWorld Academy.
+- **Courses Section:** Displays popular courses with images.
+- **Schedule Section:** Shows course duration, fees, and timings.
+- **Contact Section:** Displays email, phone number, and address.
+- **Navigation Bar:** Easy navigation between website sections.
+- **Responsive Design:** Can be styled for mobile, tablet, and desktop screens.
+
+## 📚 Available Courses
+
+| Course | Duration | Fees | Timing |
+|---|---|---|---|
+| HTML & CSS | 2 Months | ₹3000 | 10 AM |
+| Python | 3 Months | ₹4500 | 12 PM |
+| Java | 3 Months | ₹5000 | 2 PM |
+| Cyber Security | 2 Months | ₹4000 | 4 PM |
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+
+## 📂 Project Structure
+
+```text
+Programming-World/
+│
+├── index.html
+├── style.css
+└── README.md
+```
+
+## 💻 How to Run the Project
+
+1. Download or clone this repository.
+2. Open the project folder.
+3. Make sure `index.html` and `style.css` are in the same folder.
+4. Open `index.html` in your web browser.
+5. Explore the website.
+
+## 📞 Contact Information
+
+- **Academy:** TechWorld Academy
+- **Email:** info@techworld.com
+- **Phone:** 9876543210
+- **Address:** Bhavnagar, Gujarat, India
+
+## 📸 Website Sections
+
+1. Home
+2. About Us
+3. Popular Courses
+4. Course Schedule
+5. Contact Us
+
+## 👨‍💻 Author
+
+**Programming World**
+
+## 📄 License
+
+This project is created for educational and learning purposes.
+
+---
+
+⭐ Thank you for visiting Programming World!
