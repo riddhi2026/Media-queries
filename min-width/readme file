@@ -1,0 +1,72 @@
+
+# 🌐 Programming World - TechWorld Academy
+
+## 📖 About Project
+
+Programming World is an educational website created for TechWorld Academy. It provides information about programming courses, course schedules, fees, and contact details.
+
+The main purpose of this website is to help students explore technology courses and develop their programming skills.
+
+## ✨ Features
+
+- Home page with an attractive welcome section.
+- About section describing the academy.
+- Popular courses with images.
+- Course schedule with duration, fees, and timings.
+- Contact information.
+- Navigation menu for easy browsing.
+- User-friendly website layout.
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+
+## 📚 Courses Available
+
+| Course | Duration | Fees | Timing |
+|--------|----------|------|--------|
+| HTML & CSS | 2 Months | ₹3000 | 10 AM |
+| Python | 3 Months | ₹4500 | 12 PM |
+| Java | 3 Months | ₹5000 | 2 PM |
+| Cyber Security | 2 Months | ₹4000 | 4 PM |
+
+## 📂 Project Structure
+
+```text
+Programming-World/
+│
+├── index.html
+├── style.css
+└── README.md
+```
+
+## 🚀 How to Run the Project
+
+1. Download or clone the project.
+2. Open the project folder.
+3. Open `index.html` in your browser.
+4. Explore the Programming World website.
+
+## 📞 Contact Information
+
+- **Academy:** TechWorld Academy
+- **Email:** info@techworld.com
+- **Phone:** 9876543210
+- **Address:** Bhavnagar, Gujarat, India
+
+## 🎯 Objective
+
+To provide students with information about technology courses and encourage them to learn modern programming skills.
+
+## 👨‍💻 Project Name
+
+**Programming World – TechWorld Academy**
+
+## 📄 License
+
+This project is created for educational purposes.
+
+---
+
+⭐ Thank you for visiting Programming World!
